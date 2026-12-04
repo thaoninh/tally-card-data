@@ -121,10 +121,10 @@
           "key": "lyft",
           "name": "$10/month Lyft credit",
           "yearlyCents": 12000,
-          "toggle": true,
+          "monthlyUse": "\\blyft\\b",
           "activate": true,
           "resets": "Monthly, in the Lyft app",
-          "how": "Add this card in the Lyft app; the credit applies there each month and doesn’t carry over.",
+          "how": "Add this card in the Lyft app and pay for a ride with it each month; the $10 comes off in the app and doesn’t carry over. Each month with a Lyft charge on the card counts as used.",
           "until": "2027-09-30"
         },
         {
@@ -255,10 +255,10 @@
           "key": "instacart",
           "name": "$10/month Instacart credit",
           "yearlyCents": 12000,
-          "toggle": true,
+          "monthlyUse": "^(?!.*(membership|instacart\\+)).*(instacart|\\bic\\*)",
           "activate": true,
           "resets": "Monthly, while Instacart+ is active",
-          "how": "Activate the free 3 months of Instacart+ with this card; the $10 credit applies each month while Instacart+ stays on (it costs $99/year after the free months).",
+          "how": "Activate the free 3 months of Instacart+ with this card, then pay for an Instacart order with it each month; the $10 applies while Instacart+ stays on (it costs $99/year after the free months). Each month with an Instacart order on the card counts as used.",
           "until": "2027-12-31"
         }
       ],
