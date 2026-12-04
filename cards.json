@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "updatedOn": "2026-12-04",
+  "cards": [
+    {
+      "key": "sapphire_reserve",
+      "name": "Chase Sapphire Reserve",
+      "issuer": "Chase",
+      "annualFeeCents": 79500,
+      "nameMatch": "sapphire\\s*reserve",
+      "institution": "chase",
+      "pointCents": 1,
+      "pointsLabel": "points",
+      "earn": [
+        {
+          "label": "Chase Travel (including The Edit)",
+          "rate": 8,
+          "text": "chase travel|CL \\*chase"
+        },
+        {
+          "label": "Lyft",
+          "rate": 5,
+          "text": "lyft"
+        },
+        {
+          "label": "Dining, coffee and delivery",
+          "rate": 3,
+          "categories": [
+            "Restaurants",
+            "Coffee",
+            "Business meals"
+          ]
+        },
+        {
+          "label": "Flights and hotels booked direct",
+          "rate": 4,
+          "categories": [
+            "Travel",
+            "Business travel"
+          ]
+        }
+      ],
+      "baseRate": 1,
+      "benefits": [
+        {
+          "key": "travel_credit",
+          "name": "$300 travel credit",
+          "yearlyCents": 30000,
+          "match": "travel credit",
+          "resets": "Each card anniversary",
+          "period": "anniversary",
+          "how": "Automatic: the first $300 of travel each card year (flights, hotels, parking, rideshare, transit) comes back as a statement credit."
+        },
+        {
+          "key": "the_edit",
+          "name": "$500 The Edit hotel credit",
+          "yearlyCents": 50000,
+          "match": "the edit",
+          "resets": "Each year, as two $250 credits",
+          "period": "half",
+          "how": "Prepay a stay of 2+ nights at a hotel in The Edit on Chase Travel; up to $250 back per booking."
+        },
+        {
+          "key": "select_hotels",
+          "name": "$250 select hotels credit (2026 only)",
+          "yearlyCents": 25000,
+          "match": "select hotels? credit",
+          "resets": "One time, through Dec 31, 2026",
+          "how": "Prepay a stay at a select hotel brand on Chase Travel before the end of 2026.",
+          "until": "2026-12-31"
+        },
+        {
+          "key": "dining",
+          "name": "$300 Exclusive Tables dining credit",
+          "yearlyCents": 30000,
+          "match": "dining credit|exclusive tables|sapphire.*dining",
+          "resets": "$150 Jan–Jun and $150 Jul–Dec",
+          "period": "half",
+          "how": "Eat at a Sapphire Reserve Exclusive Tables restaurant booked on OpenTable and pay with this card."
+        },
+        {
+          "key": "stubhub",
+          "name": "$300 StubHub / viagogo credit",
+          "yearlyCents": 30000,
+          "match": "stubhub|viagogo",
+          "resets": "$150 Jan–Jun and $150 Jul–Dec",
+          "period": "half",
+          "how": "Activate it in your Chase account first, then buy tickets on StubHub or viagogo with this card.",
+          "until": "2027-12-31"
+        },
+        {
+          "key": "apple",
+          "name": "Apple TV+ and Apple Music",
+          "yearlyCents": 32400,
+          "toggle": true,
+          "activate": true,
+          "resets": "Complimentary subscription",
+          "how": "Activate from the Chase benefits page by Jun 22, 2027, then cancel any Apple TV+ or Apple Music you pay for separately.",
+          "until": "2027-06-22"
+        },
+        {
+          "key": "doordash",
+          "name": "DashPass and up to $35/month DoorDash promos",
+          "yearlyCents": 54000,
+          "toggle": true,
+          "activate": true,
+          "resets": "Monthly; promos don’t roll over",
+          "how": "Activate DashPass with this card ($120/year value), then use the $15 restaurant promo and two $10 grocery/retail promos each month.",
+          "until": "2029-12-31"
+        },
+        {
+          "key": "lyft",
+          "name": "$10/month Lyft credit",
+          "yearlyCents": 12000,
+          "toggle": true,
+          "activate": true,
+          "resets": "Monthly, in the Lyft app",
+          "how": "Add this card in the Lyft app; the credit applies there each month and doesn’t carry over.",
+          "until": "2027-09-30"
+        },
+        {
+          "key": "peloton",
+          "name": "$10/month Peloton credit",
+          "yearlyCents": 12000,
+          "match": "peloton",
+          "resets": "Monthly",
+          "how": "Activate it, then pay an eligible Peloton membership with this card.",
+          "until": "2027-12-31"
+        },
+        {
+          "key": "global_entry",
+          "name": "Global Entry / TSA PreCheck credit",
+          "yearlyCents": 3000,
+          "capCents": 12000,
+          "match": "global entry|tsa ?pre|precheck|nexus",
+          "toggle": true,
+          "resets": "Up to $120 once every 4 years",
+          "how": "Pay the Global Entry ($120) or TSA PreCheck fee with this card; it comes back as a statement credit. Mark it as used if you got it in the last 4 years."
+        },
+        {
+          "key": "lounges",
+          "name": "Priority Pass and Sapphire Lounges",
+          "yearlyCents": 46900,
+          "toggle": true,
+          "resets": "Membership while you hold the card",
+          "activate": true,
+          "how": "Activate Priority Pass Select from the Chase benefits page; up to two guests free."
+        }
+      ],
+      "alsoIncluded": [
+        "IHG One Rewards Platinum Elite status (through 2027)",
+        "Primary rental car coverage",
+        "Trip delay, cancellation and lost luggage insurance",
+        "Purchase protection and extended warranty",
+        "No foreign transaction fees"
+      ],
+      "sources": [
+        "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "southwest_plus",
+      "name": "Southwest Rapid Rewards Plus",
+      "issuer": "Chase",
+      "annualFeeCents": 9900,
+      "nameMatch": "southwest|rapid rewards",
+      "institution": "chase",
+      "pointCents": 1.3,
+      "pointsLabel": "points",
+      "earn": [
+        {
+          "label": "Southwest purchases",
+          "rate": 2,
+          "text": "southwest"
+        },
+        {
+          "label": "Lyft",
+          "rate": 2,
+          "text": "lyft"
+        },
+        {
+          "label": "Gas and groceries (first $5,000 a year)",
+          "rate": 2,
+          "categories": [
+            "Gas & car",
+            "Groceries"
+          ],
+          "capSpendCents": 500000
+        }
+      ],
+      "baseRate": 1,
+      "benefits": [
+        {
+          "key": "anniversary_points",
+          "name": "3,000 anniversary points",
+          "yearlyCents": 3900,
+          "anniversaryPoints": 3000,
+          "resets": "Each card anniversary",
+          "how": "Posted automatically to your Rapid Rewards account each anniversary."
+        },
+        {
+          "key": "checked_bag",
+          "name": "First checked bag free",
+          "yearlyCents": 9000,
+          "toggle": true,
+          "resets": "Every Southwest flight",
+          "how": "Put your Rapid Rewards number on the booking; the first bag is free for you and up to 8 people on it ($45 a bag each way; counted here as one round trip)."
+        },
+        {
+          "key": "flight_discount",
+          "name": "10% flight discount code",
+          "yearlyCents": 0,
+          "toggle": true,
+          "resets": "One code each card anniversary",
+          "how": "The code appears in your Rapid Rewards account within 15 days of the anniversary; it takes 10% off one booking’s base fare (not Basic fares). Its value here is 10% of your largest Southwest charge."
+        },
+        {
+          "key": "inflight",
+          "name": "25% back on inflight purchases",
+          "yearlyCents": 0,
+          "match": "inflight|in-flight",
+          "resets": "Every flight",
+          "how": "Pay for drinks and Wi-Fi on Southwest flights with this card."
+        },
+        {
+          "key": "dashpass",
+          "name": "DashPass and $10/month DoorDash credit",
+          "yearlyCents": 24000,
+          "toggle": true,
+          "activate": true,
+          "resets": "Monthly",
+          "how": "Activate DashPass with this card ($120/year value); then $10 off a non-restaurant order each month.",
+          "until": "2027-12-31"
+        },
+        {
+          "key": "instacart",
+          "name": "$10/month Instacart credit",
+          "yearlyCents": 12000,
+          "toggle": true,
+          "activate": true,
+          "resets": "Monthly, while Instacart+ is active",
+          "how": "Activate the free 3 months of Instacart+ with this card; the $10 credit applies each month while Instacart+ stays on (it costs $99/year after the free months).",
+          "until": "2027-12-31"
+        }
+      ],
+      "alsoIncluded": [
+        "Group 5 boarding and a Standard seat 48 hours before departure",
+        "Points count toward Companion Pass and A-List",
+        "No foreign transaction fees"
+      ],
+      "sources": [
+        "https://creditcards.chase.com/southwest/plus-credit-card"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "venture_x",
+      "name": "Capital One Venture X",
+      "issuer": "Capital One",
+      "annualFeeCents": 39500,
+      "nameMatch": "venture\\s*x",
+      "institution": "capital one",
+      "pointCents": 1,
+      "pointsLabel": "miles",
+      "earn": [
+        {
+          "label": "Hotels and rental cars through Capital One Travel",
+          "rate": 10,
+          "text": "COT\\*(HTL|CAR)|capital one travel.*(hotel|car)"
+        },
+        {
+          "label": "Flights and other Capital One Travel bookings",
+          "rate": 5,
+          "text": "COT\\*|capital one travel"
+        }
+      ],
+      "baseRate": 2,
+      "benefits": [
+        {
+          "key": "travel_credit",
+          "name": "$300 Capital One Travel credit",
+          "yearlyCents": 30000,
+          "match": "travel credit|capital one travel credit|cap one travel",
+          "resets": "Each card anniversary; unused credit expires",
+          "period": "anniversary",
+          "how": "Book a flight, hotel or rental car through Capital One Travel with this card; the credit posts as a statement credit. Bookings made directly with the airline or hotel don’t count."
+        },
+        {
+          "key": "anniversary_miles",
+          "name": "10,000 anniversary miles",
+          "yearlyCents": 10000,
+          "anniversaryPoints": 10000,
+          "resets": "Each card anniversary",
+          "how": "Posted automatically each anniversary. Worth $100 toward travel (Purchase Eraser) or more when moved to an airline partner."
+        },
+        {
+          "key": "global_entry",
+          "name": "Global Entry / TSA PreCheck credit",
+          "yearlyCents": 3000,
+          "capCents": 12000,
+          "match": "global entry|tsa ?pre|precheck|nexus",
+          "toggle": true,
+          "resets": "Up to $120 once every 4 years",
+          "how": "Pay the Global Entry ($120) or TSA PreCheck fee with this card; it comes back as a statement credit. Mark it as used if you got it in the last 4 years."
+        },
+        {
+          "key": "lounges",
+          "name": "Capital One Lounges and Priority Pass",
+          "yearlyCents": 46900,
+          "toggle": true,
+          "resets": "Membership while you hold the card",
+          "activate": true,
+          "how": "Enroll in Priority Pass from the card’s Benefits tab, then show the card or the digital pass at the lounge."
+        },
+        {
+          "key": "hotel_experience",
+          "name": "Premier / Lifestyle Collection hotel credit",
+          "yearlyCents": 10000,
+          "match": "premier collection|lifestyle collection|experience credit",
+          "toggle": true,
+          "resets": "Up to $100 per stay",
+          "how": "Book a Premier Collection hotel (or Lifestyle Collection, $50) through Capital One Travel; the hotel applies the credit at checkout. Counted once a year here."
+        }
+      ],
+      "alsoIncluded": [
+        "Hertz status upgrade (enroll on the Benefits tab)",
+        "Cell phone protection up to $800 when you pay the phone bill with this card",
+        "Primary rental car coverage",
+        "No foreign transaction fees"
+      ],
+      "sources": [
+        "https://www.capitalone.com/credit-cards/venture-x/"
+      ],
+      "checkedOn": "2026-12-04"
+    }
+  ]
+}
