@@ -250,9 +250,19 @@
         "No foreign transaction fees"
       ],
       "sources": [
-        "https://creditcards.chase.com/southwest/plus-credit-card"
+        "https://creditcards.chase.com/southwest/plus-credit-card",
+        "https://nerdwallet.com/travel/news/southwest-rapid-rewards-2027-changes",
+        "https://frequentmiler.com/major-southwest-changes-coming-in-2027/"
       ],
-      "checkedOn": "2026-12-04"
+      "checkedOn": "2026-12-04",
+      "changes": [
+        {
+          "key": "rapid_rewards_2027",
+          "on": "2027-01-01",
+          "what": "Southwest's Rapid Rewards overhaul starts: Companion Pass moves to Tier Qualifying Points, and card spending earns 1 tier point per dollar. Anniversary points and bonus-category points still earn Rapid Rewards points but not tier points.",
+          "watchOut": "The 3,000 anniversary points no longer help toward Companion Pass or status. The $99 fee has not changed."
+        }
+      ]
     },
     {
       "key": "venture_x",
