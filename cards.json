@@ -56,9 +56,9 @@
           "name": "$500 The Edit hotel credit",
           "yearlyCents": 50000,
           "match": "the edit",
-          "resets": "Each year, as two $250 credits",
-          "period": "half",
-          "how": "Prepay a stay of 2+ nights at a hotel in The Edit on Chase Travel; up to $250 back per booking."
+          "resets": "Each calendar year, up to two $250 credits",
+          "period": "calendar",
+          "how": "Prepay a stay of 2+ nights at a hotel in The Edit on Chase Travel; up to $250 back per booking, $500 a year."
         },
         {
           "key": "select_hotels",
@@ -164,9 +164,18 @@
         "No foreign transaction fees"
       ],
       "sources": [
-        "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve"
+        "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+        "https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire.html"
       ],
-      "checkedOn": "2026-12-04"
+      "checkedOn": "2026-12-04",
+      "changes": [
+        {
+          "key": "lyft_5x_ends",
+          "on": "2027-09-30",
+          "what": "The 5x points on Lyft rides end. Lyft rides go back to the card's regular rate.",
+          "watchOut": "The $10/month Lyft credit ends the same day."
+        }
+      ]
     },
     {
       "key": "southwest_plus",
@@ -248,7 +257,7 @@
           "yearlyCents": 12000,
           "monthlyUse": "doordash|\\bdd \\*",
           "resets": "Monthly; doesn’t roll over",
-          "how": "Pay for a non-restaurant DoorDash order (grocery, convenience, retail) with this card each month; $10 comes off at checkout. Each month with a DoorDash charge on the card counts as used.",
+          "how": "Pay for a non-restaurant DoorDash order (grocery, convenience, retail) with this card each month; $10 comes off at checkout. Each month with a DoorDash charge on the card counts as used. If you activated before Sep 1, 2026 it is $10 per quarter instead.",
           "until": "2027-12-31"
         },
         {
@@ -274,6 +283,12 @@
       ],
       "checkedOn": "2026-12-04",
       "changes": [
+        {
+          "key": "lyft_2x_ends",
+          "on": "2027-12-31",
+          "what": "The 2x points on Lyft rides end. Lyft rides go back to 1x.",
+          "watchOut": "The DashPass, DoorDash and Instacart perks also end on this date."
+        },
         {
           "key": "rapid_rewards_2027",
           "on": "2027-01-01",
@@ -348,7 +363,7 @@
           "match": "premier collection|lifestyle collection|experience credit",
           "toggle": true,
           "resets": "Up to $100 per stay",
-          "how": "Book a Premier Collection hotel (or Lifestyle Collection, $50) through Capital One Travel; the hotel applies the credit at checkout. Counted once a year here."
+          "how": "Book a Premier Collection hotel or vacation rental (or Lifestyle Collection, $50) through Capital One Travel; the credit is applied at checkout or booking. Counted once a year here."
         }
       ],
       "alsoIncluded": [
