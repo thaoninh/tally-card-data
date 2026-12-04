@@ -99,13 +99,22 @@
           "until": "2027-06-22"
         },
         {
-          "key": "doordash",
-          "name": "DashPass and up to $35/month DoorDash promos",
-          "yearlyCents": 54000,
+          "key": "dashpass",
+          "name": "DashPass membership",
+          "yearlyCents": 12000,
           "toggle": true,
           "activate": true,
+          "resets": "Membership while you hold the card",
+          "how": "Activate DashPass with this card from the Chase benefits page ($120/year value: $0 delivery fees on eligible orders).",
+          "until": "2029-12-31"
+        },
+        {
+          "key": "doordash",
+          "name": "Up to $35/month DoorDash promos",
+          "yearlyCents": 42000,
+          "monthlyUse": "doordash|\\bdd \\*",
           "resets": "Monthly; promos don’t roll over",
-          "how": "Activate DashPass with this card ($120/year value), then use the $15 restaurant promo and two $10 grocery/retail promos each month.",
+          "how": "Pay for DoorDash with this card each month: a $15 restaurant promo and two $10 grocery/retail promos apply at checkout (DashPass must be active). Each month with a DoorDash charge on the card counts as used.",
           "until": "2029-12-31"
         },
         {
@@ -225,12 +234,21 @@
         },
         {
           "key": "dashpass",
-          "name": "DashPass and $10/month DoorDash credit",
-          "yearlyCents": 24000,
+          "name": "DashPass membership",
+          "yearlyCents": 12000,
           "toggle": true,
           "activate": true,
-          "resets": "Monthly",
-          "how": "Activate DashPass with this card ($120/year value); then $10 off a non-restaurant order each month.",
+          "resets": "Membership while you hold the card",
+          "how": "Activate DashPass with this card ($120/year value: $0 delivery fees on eligible orders).",
+          "until": "2027-12-31"
+        },
+        {
+          "key": "doordash",
+          "name": "$10/month DoorDash credit",
+          "yearlyCents": 12000,
+          "monthlyUse": "doordash|\\bdd \\*",
+          "resets": "Monthly; doesn’t roll over",
+          "how": "Pay for a non-restaurant DoorDash order (grocery, convenience, retail) with this card each month; $10 comes off at checkout. Each month with a DoorDash charge on the card counts as used.",
           "until": "2027-12-31"
         },
         {
