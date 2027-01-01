@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-04",
+  "updatedOn": "2027-01-01",
   "cards": [
     {
       "key": "sapphire_reserve",
@@ -56,9 +56,9 @@
           "name": "$500 The Edit hotel credit",
           "yearlyCents": 50000,
           "match": "the edit",
-          "resets": "Each calendar year, up to two $250 credits",
-          "period": "calendar",
-          "how": "Prepay a stay of 2+ nights at a hotel in The Edit on Chase Travel; up to $250 back per booking, $500 a year."
+          "resets": "$250 Jan–Jun and $250 Jul–Dec",
+          "period": "half",
+          "how": "Prepay a stay of 2+ nights at a hotel in The Edit on Chase Travel (\"Pay Now\"); up to $250 back in each half of the year, $500 a year."
         },
         {
           "key": "select_hotels",
@@ -167,7 +167,7 @@
         "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
         "https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire.html"
       ],
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2027-01-01",
       "changes": [
         {
           "key": "lyft_5x_ends",
@@ -281,7 +281,7 @@
         "https://nerdwallet.com/travel/news/southwest-rapid-rewards-2027-changes",
         "https://frequentmiler.com/major-southwest-changes-coming-in-2027/"
       ],
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2027-01-01",
       "changes": [
         {
           "key": "lyft_2x_ends",
@@ -354,7 +354,7 @@
           "toggle": true,
           "resets": "Membership while you hold the card",
           "activate": true,
-          "how": "Enroll in Priority Pass from the card’s Benefits tab, then show the card or the digital pass at the lounge."
+          "how": "Enroll in Priority Pass from the card’s Benefits tab, then show the card or the digital pass at the lounge. Since Feb 1, 2026 guests are no longer free ($35 each at Priority Pass) and authorized users need a $125/year lounge fee."
         },
         {
           "key": "hotel_experience",
@@ -375,7 +375,7 @@
       "sources": [
         "https://www.capitalone.com/credit-cards/venture-x/"
       ],
-      "checkedOn": "2026-12-04"
+      "checkedOn": "2027-01-01"
     }
   ]
 }
